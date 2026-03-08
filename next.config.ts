@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: {
+    // Optimizes package imports to reduce bundle size
+    optimizePackageImports: ['lucide-react', 'date-fns', 'framer-motion'],
+  },
 };
 
 export default nextConfig;
