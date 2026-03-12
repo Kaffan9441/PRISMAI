@@ -62,7 +62,7 @@ function ShaderCanvas() {
       const mesh = new THREE.Mesh(geometry, material)
       scene.add(mesh)
 
-      let renderer: THREE.WebGLRenderer
+      let renderer: InstanceType<typeof THREE.WebGLRenderer>
       try {
         renderer = new THREE.WebGLRenderer({
           antialias: false,
