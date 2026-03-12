@@ -35,7 +35,7 @@ export default async function AdminCenterDetailPage({
   const sessions = sessionsRes.data ?? []
 
   const roleColors: Record<string, string> = {
-    center_admin: "bg-violet-500/15 text-violet-400",
+    center_admin: "bg-secondary/15 text-secondary",
     tutor: "bg-blue-500/15 text-blue-400",
     super_admin: "bg-orange-500/15 text-orange-400",
   }
@@ -81,7 +81,7 @@ export default async function AdminCenterDetailPage({
           </div>
         </CardContent></Card>
         <Card><CardContent className="p-5 flex items-center gap-3">
-          <FileText size={20} className="text-violet-400" />
+          <FileText size={20} className="text-secondary" />
           <div>
             <div className="text-2xl font-bold">{sessions.length}</div>
             <div className="text-xs text-muted-foreground">Recent Sessions</div>

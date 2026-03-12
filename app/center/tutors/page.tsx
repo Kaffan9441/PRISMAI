@@ -114,7 +114,7 @@ export default function TutorsPage() {
                 <div className="flex-1 min-w-0">
                   <div className="font-semibold truncate">{tutor.full_name ?? 'Unnamed'}</div>
                   <div className="text-xs text-muted-foreground truncate">{tutor.email}</div>
-                  <Badge variant="outline" className="text-xs mt-1 text-violet-400 border-violet-500/20">Tutor</Badge>
+                  <Badge variant="outline" className="text-xs mt-1 text-secondary border-secondary/20">Tutor</Badge>
                 </div>
               </CardContent>
             </Card>

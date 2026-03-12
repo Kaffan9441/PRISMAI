@@ -58,10 +58,10 @@ export default function LoginPage() {
       <div className="relative z-20 w-full max-w-md mx-4">
         {/* Logo */}
         <div className="flex items-center justify-center gap-2 mb-8">
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center shadow-lg shadow-emerald-500/30">
+          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary to-primary/80 flex items-center justify-center shadow-lg shadow-primary/30">
             <span className="text-white font-bold text-sm">P</span>
           </div>
-          <span className="font-bold text-2xl tracking-tight text-white">PRISM<span className="text-emerald-400">AI</span></span>
+          <span className="font-bold text-2xl tracking-tight text-white">PRISM<span className="text-primary">AI</span></span>
         </div>
 
         <div className="bg-card/80 backdrop-blur-xl border border-border rounded-2xl p-8 shadow-2xl shadow-black/50">

@@ -23,14 +23,14 @@ export function Hero() {
         >
           {/* Wordmark — no pill, just clean type */}
           <p className="text-xs font-bold tracking-[0.35em] uppercase text-white/40 mb-5">
-            <span>PRISM</span><span className="text-emerald-400">AI</span>
+            <span>PRISM</span><span className="text-primary">AI</span>
           </p>
 
           {/* Headline */}
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.1]">
             The Operating System
             <br />
-            <span className="bg-gradient-to-r from-emerald-400 via-green-400 to-teal-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-primary via-primary/80 to-accent bg-clip-text text-transparent">
               for Tutoring Centers
             </span>
           </h1>
@@ -66,7 +66,7 @@ export function Hero() {
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 2, repeat: Infinity }}
         >
-          <div className="w-px h-12 bg-gradient-to-b from-emerald-400/40 to-transparent mx-auto" />
+          <div className="w-px h-12 bg-gradient-to-b from-primary/40 to-transparent mx-auto" />
         </motion.div>
       </div>
     </section>

@@ -245,7 +245,7 @@ export default function NewSessionPage() {
             variant="outline"
             onClick={generateAIComment}
             disabled={aiLoading || !form.raw_notes.trim()}
-            className="w-full border-violet-500/30 text-violet-400 hover:bg-violet-500/10"
+            className="w-full border-secondary/30 text-secondary hover:bg-secondary/10"
           >
             {aiLoading ? (
               <><Loader2 size={16} className="animate-spin mr-2" />Generating...</>
@@ -258,11 +258,11 @@ export default function NewSessionPage() {
 
       {/* AI Preview */}
       {form.ai_comment && (
-        <Card className="border-violet-500/20 bg-violet-500/5">
+        <Card className="border-secondary/20 bg-secondary/5">
           <CardHeader>
             <div className="flex items-center gap-2">
               <CardTitle className="text-base">AI-Generated Comment</CardTitle>
-              <Badge variant="outline" className="text-xs text-violet-400 border-violet-500/20"><Sparkles size={11} className="mr-1" />AI</Badge>
+              <Badge variant="outline" className="text-xs text-secondary border-secondary/20"><Sparkles size={11} className="mr-1" />AI</Badge>
             </div>
             <p className="text-xs text-muted-foreground mt-1">Review and edit before submitting</p>
           </CardHeader>

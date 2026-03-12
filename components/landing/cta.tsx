@@ -14,7 +14,7 @@ export function CTA() {
         viewport={{ once: true }}
         className="max-w-3xl mx-auto text-center p-12 rounded-3xl border border-primary/20 bg-primary/5 relative overflow-hidden"
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 via-transparent to-teal-500/5" />
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-accent/5" />
         <div className="relative z-10">
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">
             Ready to transform your center?

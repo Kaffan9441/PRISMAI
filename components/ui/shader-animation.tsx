@@ -127,7 +127,7 @@ function ShaderCanvas() {
 const LazyShaderCanvas = dynamic(() => Promise.resolve(ShaderCanvas), {
   ssr: false,
   loading: () => (
-    <div className="absolute inset-0 w-full h-full bg-gradient-to-br from-gray-950 via-emerald-950/20 to-gray-950" />
+    <div className="absolute inset-0 w-full h-full bg-gradient-to-br from-gray-950 via-green-950/20 to-gray-950" />
   ),
 })
 
@@ -138,7 +138,7 @@ export function ShaderAnimation({ className, overlay = false, overlayOpacity = 0
       {overlay && (
         <div
           className="absolute inset-0 z-10"
-          style={{ backgroundColor: `rgba(10, 10, 15, ${overlayOpacity})` }}
+          style={{ backgroundColor: `rgba(26, 29, 35, ${overlayOpacity})` }}
         />
       )}
     </div>

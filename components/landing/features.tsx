@@ -8,17 +8,17 @@ const features = [
     icon: ClipboardCheck,
     title: "AI Session Notes",
     description: "Tutors speak or type raw notes — Gemini AI formats them into professional parent-facing summaries that follow your center's exact guidelines.",
-    color: "text-violet-400",
-    bg: "bg-violet-500/10",
-    border: "border-violet-500/20",
+    color: "text-secondary",
+    bg: "bg-secondary/10",
+    border: "border-secondary/20",
   },
   {
     icon: Brain,
     title: "Manager Approval Workflow",
     description: "Every note goes through a manager review queue. Approve, reject, edit inline, or request an AI rewrite — all before parents see anything.",
-    color: "text-purple-400",
-    bg: "bg-purple-500/10",
-    border: "border-purple-500/20",
+    color: "text-secondary",
+    bg: "bg-secondary/10",
+    border: "border-secondary/20",
   },
   {
     icon: Mail,
@@ -48,9 +48,9 @@ const features = [
     icon: BookOpen,
     title: "Homework Generator",
     description: "AI generates curriculum-matched practice problems for Math, English, and Science — personalized per student and embedded directly in parent emails.",
-    color: "text-teal-400",
-    bg: "bg-teal-500/10",
-    border: "border-teal-500/20",
+    color: "text-primary",
+    bg: "bg-primary/10",
+    border: "border-primary/20",
   },
 ]
 
@@ -66,7 +66,7 @@ export function Features() {
       >
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-4">
           Everything your center needs,{" "}
-          <span className="bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
             in one platform
           </span>
         </h2>

@@ -141,10 +141,10 @@ export default function CheckinPage() {
       {/* Header */}
       <div className="px-6 pt-10 pb-6">
         <div className="flex items-center gap-2 mb-4">
-          <div className="w-6 h-6 rounded-md bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center">
+          <div className="w-6 h-6 rounded-md bg-gradient-to-br from-primary to-primary/80 flex items-center justify-center">
             <span className="text-white font-bold text-[10px]">P</span>
           </div>
-          <span className="font-bold text-sm">PRISM<span className="text-emerald-400">AI</span></span>
+          <span className="font-bold text-sm">PRISM<span className="text-primary">AI</span></span>
         </div>
         <h1 className="text-lg font-bold">Hey {student?.full_name.split(' ')[0]}! 👋</h1>
         <p className="text-muted-foreground text-sm">Quick check-in — takes about 1 minute</p>

@@ -33,7 +33,7 @@ export default async function AdminPage() {
 
       <div className="grid grid-cols-3 gap-4">
         <Card><CardContent className="p-5">
-          <Building2 size={20} className="text-violet-400 mb-3" />
+          <Building2 size={20} className="text-secondary mb-3" />
           <div className="text-2xl font-bold">{centers.length}</div>
           <div className="text-xs text-muted-foreground">Centers</div>
         </CardContent></Card>

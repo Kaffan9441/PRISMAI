@@ -65,8 +65,8 @@ export default async function TutorHomePage() {
       {/* Stats */}
       <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
         <Card><CardContent className="p-5">
-          <div className="w-9 h-9 rounded-lg bg-violet-500/10 flex items-center justify-center mb-3">
-            <Users size={18} className="text-violet-400" />
+          <div className="w-9 h-9 rounded-lg bg-secondary/10 flex items-center justify-center mb-3">
+            <Users size={18} className="text-secondary" />
           </div>
           <div className="text-2xl font-bold">{students.length}</div>
           <div className="text-xs text-muted-foreground">My Students</div>

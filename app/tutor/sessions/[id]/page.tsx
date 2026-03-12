@@ -102,7 +102,7 @@ export default async function TutorSessionDetailPage({
               {session.final_comment ? 'Approved Comment' : 'AI-Generated Comment'}
             </CardTitle>
             {session.ai_comment && !session.final_comment && (
-              <Badge variant="outline" className="text-xs text-violet-400 border-violet-500/20 bg-violet-500/10">
+              <Badge variant="outline" className="text-xs text-secondary border-secondary/20 bg-secondary/10">
                 <Sparkles size={11} className="mr-1" />AI Generated
               </Badge>
             )}

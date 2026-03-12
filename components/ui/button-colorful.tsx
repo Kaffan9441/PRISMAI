@@ -26,7 +26,7 @@ export function ButtonColorful({
             <div
                 className={cn(
                     "absolute inset-0",
-                    "bg-gradient-to-r from-green-500 via-emerald-400 to-teal-400",
+                    "bg-gradient-to-r from-primary via-primary/80 to-accent",
                     "opacity-40 group-hover:opacity-80",
                     "blur transition-opacity duration-500"
                 )}

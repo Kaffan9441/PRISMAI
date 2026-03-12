@@ -232,7 +232,7 @@ export function SessionApprovalClient({ session, checkin, currentUserId }: Sessi
                 {session.final_comment ? 'Final Comment' : session.ai_comment ? 'AI-Generated Comment' : 'Comment'}
               </CardTitle>
               {session.ai_comment != null && (
-                <Badge variant="outline" className="text-xs text-violet-400 border-violet-500/20 bg-violet-500/10">
+                <Badge variant="outline" className="text-xs text-secondary border-secondary/20 bg-secondary/10">
                   <Sparkles size={11} className="mr-1" />AI Generated
                 </Badge>
               )}
@@ -281,7 +281,7 @@ export function SessionApprovalClient({ session, checkin, currentUserId }: Sessi
                 </Button>
                 <Button
                   variant="outline"
-                  className="border-violet-500/30 text-violet-400 hover:bg-violet-500/10"
+                  className="border-secondary/30 text-secondary hover:bg-secondary/10"
                   onClick={() => setShowRewriteDialog(true)}
                   disabled={!!loading}
                 >
@@ -352,7 +352,7 @@ export function SessionApprovalClient({ session, checkin, currentUserId }: Sessi
           <DialogFooter>
             <Button variant="outline" onClick={() => setShowRewriteDialog(false)}>Cancel</Button>
             <Button
-              className="bg-violet-600 hover:bg-violet-700 text-white"
+              className="bg-secondary hover:bg-secondary/90 text-white"
               onClick={handleAIRewrite}
               disabled={loading === 'rewrite'}
             >

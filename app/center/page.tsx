@@ -69,8 +69,8 @@ export default async function CenterHomePage() {
       title: "Active Students",
       value: studentsCount,
       icon: Users,
-      color: "text-violet-400",
-      bg: "bg-violet-500/10",
+      color: "text-secondary",
+      bg: "bg-secondary/10",
       href: "/center/students",
     },
     {

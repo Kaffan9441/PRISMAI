@@ -49,7 +49,7 @@ export function CyberneticBentoGrid() {
       <div className="text-center mb-12">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-4">
           Everything your center needs,{' '}
-          <span className="bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
             in one platform
           </span>
         </h2>
@@ -63,8 +63,8 @@ export function CyberneticBentoGrid() {
         <BentoItem className="col-span-2 row-span-2">
           <div className="flex flex-col h-full justify-between">
             <div>
-              <div className="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-500/20 flex items-center justify-center mb-4">
-                <ClipboardCheck className="text-emerald-400" size={22} />
+              <div className="w-11 h-11 rounded-xl bg-primary/15 border border-primary/20 flex items-center justify-center mb-4">
+                <ClipboardCheck className="text-primary" size={22} />
               </div>
               <h2 className="text-xl font-bold text-white">AI Session Notes</h2>
               <p className="mt-2 text-muted-foreground text-sm leading-relaxed">
@@ -73,12 +73,12 @@ export function CyberneticBentoGrid() {
             </div>
             <div className="mt-6 rounded-xl bg-background/60 border border-border p-4 space-y-3 text-xs text-muted-foreground font-mono">
               <div className="flex items-start gap-2">
-                <span className="text-emerald-400 shrink-0 font-semibold">RAW</span>
+                <span className="text-primary shrink-0 font-semibold">RAW</span>
                 <span className="opacity-70 leading-relaxed">&ldquo;worked on quadratic equations, student struggled with factoring but got it by end&rdquo;</span>
               </div>
               <div className="h-px bg-border" />
               <div className="flex items-start gap-2">
-                <Sparkles size={12} className="text-emerald-400 shrink-0 mt-0.5" />
+                <Sparkles size={12} className="text-primary shrink-0 mt-0.5" />
                 <span className="text-foreground/80 leading-relaxed">Today Aiden made strong progress on quadratic equations. With focused practice, he successfully mastered factoring — a key algebra skill that will serve him well going forward.</span>
               </div>
             </div>
@@ -87,8 +87,8 @@ export function CyberneticBentoGrid() {
 
         {/* Row 1, Col 3: Manager Approval */}
         <BentoItem>
-          <div className="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/20 flex items-center justify-center mb-3">
-            <Brain className="text-violet-400" size={20} />
+          <div className="w-10 h-10 rounded-xl bg-secondary/15 border border-secondary/20 flex items-center justify-center mb-3">
+            <Brain className="text-secondary" size={20} />
           </div>
           <h2 className="text-base font-bold text-white">Manager Approval</h2>
           <p className="mt-1.5 text-muted-foreground text-sm leading-relaxed">
@@ -119,7 +119,7 @@ export function CyberneticBentoGrid() {
           <div className="mt-4 flex flex-wrap gap-2">
             {[
               { label: 'Grades reported', icon: <Star size={10} className="text-yellow-400" /> },
-              { label: 'Homework tracked', icon: <CheckCircle size={10} className="text-emerald-400" /> },
+              { label: 'Homework tracked', icon: <CheckCircle size={10} className="text-primary" /> },
               { label: 'Tests flagged', icon: <CheckCircle size={10} className="text-orange-400" /> },
             ].map(({ label, icon }) => (
               <div key={label} className="flex items-center gap-1.5 text-xs text-muted-foreground bg-background/40 border border-border rounded-full px-2.5 py-1">
@@ -144,8 +144,8 @@ export function CyberneticBentoGrid() {
         {/* Row 3: Team Messaging (full width) */}
         <BentoItem className="col-span-4">
           <div className="flex items-center gap-6">
-            <div className="w-12 h-12 rounded-xl bg-teal-500/15 border border-teal-500/20 flex items-center justify-center shrink-0">
-              <MessageSquare className="text-teal-400" size={22} />
+            <div className="w-12 h-12 rounded-xl bg-primary/15 border border-primary/20 flex items-center justify-center shrink-0">
+              <MessageSquare className="text-primary" size={22} />
             </div>
             <div className="flex-1 min-w-0">
               <h2 className="text-base font-bold text-white">Team Messaging</h2>
@@ -155,7 +155,7 @@ export function CyberneticBentoGrid() {
             </div>
             <div className="hidden md:flex items-center gap-3 shrink-0">
               {['#general', '#announcements', '#math-team'].map(ch => (
-                <span key={ch} className="text-xs text-teal-400/80 bg-teal-500/10 border border-teal-500/20 rounded-full px-3 py-1 font-mono">
+                <span key={ch} className="text-xs text-primary/80 bg-primary/10 border border-primary/20 rounded-full px-3 py-1 font-mono">
                   {ch}
                 </span>
               ))}

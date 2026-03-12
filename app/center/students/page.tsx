@@ -19,8 +19,8 @@ export default async function StudentsPage() {
 
   const gradeColors: Record<string, string> = {
     "9th Grade": "bg-blue-500/10 text-blue-400 border-blue-500/20",
-    "10th Grade": "bg-violet-500/10 text-violet-400 border-violet-500/20",
-    "11th Grade": "bg-purple-500/10 text-purple-400 border-purple-500/20",
+    "10th Grade": "bg-secondary/10 text-secondary border-secondary/20",
+    "11th Grade": "bg-secondary/10 text-secondary border-secondary/20",
     "12th Grade": "bg-indigo-500/10 text-indigo-400 border-indigo-500/20",
   }
 
@@ -57,7 +57,7 @@ export default async function StudentsPage() {
               <Card className="hover:border-primary/30 transition-all duration-200 hover:shadow-lg hover:shadow-primary/5 cursor-pointer group">
                 <CardContent className="p-5">
                   <div className="flex items-start justify-between mb-3">
-                    <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-500/20 to-indigo-500/20 border border-primary/20 flex items-center justify-center">
+                    <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-secondary/20 to-secondary/10 border border-primary/20 flex items-center justify-center">
                       <span className="font-bold text-primary text-sm">
                         {student.full_name.charAt(0).toUpperCase()}
                       </span>
